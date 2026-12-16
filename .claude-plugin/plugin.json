@@ -1,0 +1,7 @@
+{
+  "name": "lora-finetune-lab",
+  "description": "LoRA fine-tuning with a before/after eval, on a free GPU",
+  "version": "0.1.0",
+  "author": { "name": "Prajwal Sinha" },
+  "skills": ["./skills/lora-finetune-lab"]
+}
