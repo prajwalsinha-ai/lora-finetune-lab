@@ -1,0 +1,11 @@
+{
+  "name": "lora-finetune-lab",
+  "owner": { "name": "Prajwal Sinha" },
+  "plugins": [
+    {
+      "name": "lora-finetune-lab",
+      "source": "./",
+      "description": "Fine-tune a small open model and prove it got better"
+    }
+  ]
+}
